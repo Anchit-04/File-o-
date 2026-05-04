@@ -1,0 +1,12 @@
+{
+  "hello.txt": {
+    "version_number": 2,
+    "sha256_hash": "7652a7453f7092e1f6f040d32c746034ca7d07253b99f58b85e39fb636088baf",
+    "last_sync": "2026-05-03T22:04:56.388455"
+  },
+  ".sync_state.json": {
+    "version_number": 2,
+    "sha256_hash": "3010af710ff2e35606ce26fa5cb8fec8af7fee231f598ddd40d1928fcd81948a",
+    "last_sync": "2026-05-03T22:04:56.475084"
+  }
+}
